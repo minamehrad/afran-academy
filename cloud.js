@@ -1,6 +1,7 @@
 /* AFRAN MANAGER cloud layer: single-user login (Mina), offline-first sync with Supabase. Fill in the two values below. */
-const SB_URL = 'https://YOUR-PROJECT.supabase.co', SB_KEY = 'YOUR-ANON-KEY';
-const sb = supabase.createClient(SB_URL, SB_KEY);
+const SB_URL = 'https://YOUR-PROJECT.supabase.co', SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5xcWp2bm5kY2JzeWN6cHZ5cHlqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4MDU1MjUsImV4cCI6MjExMTM4MTUyNX0.3lPlsWKQTRR3JYzfI30SOzOL3ZqSqz5CPbNHOQ0hrTE';
+const sb = supabase.createClient(https://nqqjvnndcbsyczpvypyj.supabase.co
+, eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5xcWp2bm5kY2JzeWN6cHZ5cHlqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4MDU1MjUsImV4cCI6MjExMTM4MTUyNX0.3lPlsWKQTRR3JYzfI30SOzOL3ZqSqz5CPbNHOQ0hrTE);
 const CK = 'afran-cloud', COLS = { t:'teachers', s:'students', c:'classes', p:'pay', e:'expenses', sa:'salaries', h:'holidays', m:'memos', w:'works' };
 let ok = false, timer = null, st = { snap:{}, last:'1970-01-01T00:00:00Z', ok:false };
 try { st = Object.assign(st, JSON.parse(localStorage.getItem(CK))); } catch (e) {}
